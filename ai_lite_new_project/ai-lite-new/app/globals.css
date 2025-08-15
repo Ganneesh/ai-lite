@@ -23,4 +23,23 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  /* Add smooth scrolling behavior for the whole page */
+  scroll-behavior: smooth;
+}
+
+/* Add custom animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Create a utility class for the animation */
+.animate-fadeInUp {
+  animation: fadeInUp 0.8s ease-out forwards;
 }
